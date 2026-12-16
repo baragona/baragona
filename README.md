@@ -10,5 +10,6 @@ Founder & CEO of [DeepAI](https://deepai.org). Generalist engineer, from the ele
 - [crt-xdr](https://github.com/baragona/crt-xdr): CRT simulation for Macs that uses HDR to draw scanlines without dimming the picture
 - [Brightness](https://github.com/baragona/Brightness): one slider for all your displays
 - Zendo: custom computer vision training at DeepAI, used by SpaceX and Kauaʻi conservation biologists
+- Browser games: [Volley Fire](https://github.com/baragona/volley_fire), an artillery game on destructible islands, and [Jtris](https://github.com/baragona/jtris), a falling-block game on Google Play
 
 More at [baragona.org](https://baragona.org) · [LinkedIn](https://www.linkedin.com/in/baragona/) · [X](https://x.com/KevinBaragona)
